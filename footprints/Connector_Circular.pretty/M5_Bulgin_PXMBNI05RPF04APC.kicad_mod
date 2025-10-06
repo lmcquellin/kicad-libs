@@ -1,0 +1,297 @@
+(footprint "M5_Bulgin_PXMBNI05RPF04APC"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "M5 front panel mounting male connector with PCB terminals")
+	(tags "connector, circular, M5, 3 pin, male, panel-mount")
+	(property "Reference" "REF**"
+		(at 0 -4.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "391ba287-b310-4c35-9159-6978983a513b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "M5_Bulgin_PXMBNI05RPF04APC"
+		(at 0 5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4aea435d-e876-4a06-b51c-52abc63f8b2d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9ab38c49-9e76-4fbb-86b5-9420e3763e95")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ff3016b2-3ee5-49ec-948f-41dd6c2dc2a4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ca64270d-dbf3-4370-95d5-786c97267f65")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -3.89 -0.3)
+		(end -2.29 -3.22)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7662fa4d-5694-4c95-ae42-ad6eee8962a0")
+	)
+	(fp_line
+		(start -3.89 0.3)
+		(end -3.89 -0.3)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7994bc93-24ea-4ff7-a053-8dc647bf036a")
+	)
+	(fp_line
+		(start -3.89 0.3)
+		(end -2.29 3.22)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "925e7c6a-8c2f-4565-a18c-942b7ff14244")
+	)
+	(fp_line
+		(start -2.29 -3.22)
+		(end -1.69 -3.52)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "af6a1644-d388-4232-8002-d6d7e4eadcbb")
+	)
+	(fp_line
+		(start -1.69 -3.52)
+		(end 1.69 -3.52)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2a537c6d-6c56-492c-8c17-2f7966317f41")
+	)
+	(fp_line
+		(start -1.69 3.52)
+		(end -2.29 3.22)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f4d747d2-73ca-4ddc-9508-187c0dc276a9")
+	)
+	(fp_line
+		(start -1.69 3.52)
+		(end 1.69 3.52)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7c87e193-c7f8-46c6-8529-761884817417")
+	)
+	(fp_line
+		(start -0.6 2.4)
+		(end 0 1.8)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "068d494a-53a4-4e4d-a65e-cc19bdad4fbf")
+	)
+	(fp_line
+		(start 0.6 2.4)
+		(end 0 1.8)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ea68a12a-15aa-4720-a89f-c04403f28185")
+	)
+	(fp_line
+		(start 1.69 3.52)
+		(end 2.29 3.22)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1d94742c-3f41-4a84-8dae-49245fd6b009")
+	)
+	(fp_line
+		(start 2.29 -3.22)
+		(end 1.69 -3.52)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "000b38a1-acbb-4b28-83ae-b67a044ba5f5")
+	)
+	(fp_line
+		(start 2.29 -3.22)
+		(end 3.89 -0.3)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ec2bae21-f92b-453c-9969-fd08c712902e")
+	)
+	(fp_line
+		(start 3.89 0.3)
+		(end 2.29 3.22)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "96e58586-fe38-4ac7-8d12-7c330dca1633")
+	)
+	(fp_line
+		(start 3.89 0.3)
+		(end 3.89 -0.3)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4ae30e36-3e18-46db-9445-f9f694a6043c")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 2.5 0)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "31d7440c-91ee-47fd-8e17-059cc8966d3d")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 4.1 0)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "54e146f3-d4cb-43ac-abbe-170ae8119df0")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 4 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "a77faca2-de5f-431d-8b30-efc3822c682e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8cee6b37-e3da-451f-ac6c-65520c11f0f7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0.65 0.625)
+		(size 1 1)
+		(drill 0.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0762a095-e1be-47fb-9bfc-1da5e74c42f3")
+	)
+	(pad "2" thru_hole circle
+		(at -0.625 0.625)
+		(size 1 1)
+		(drill 0.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ac8b8006-83aa-4eab-a1f2-9533b8b59a7b")
+	)
+	(pad "3" thru_hole circle
+		(at -0.625 -0.625)
+		(size 1 1)
+		(drill 0.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "748048ad-ce31-48b5-8463-20770351c959")
+	)
+	(pad "4" thru_hole circle
+		(at 0.625 -0.625)
+		(size 1 1)
+		(drill 0.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1da86764-bbbe-4d5a-9819-9e0199ac2a81")
+	)
+	(model "/home/liammcquellin/github/kicad-libs/3dmodels/Connector_Circular.3dshapes/pxmbni05rpf.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 180 -90 0)
+		)
+	)
+)
